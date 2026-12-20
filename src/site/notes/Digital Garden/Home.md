@@ -15,11 +15,11 @@
 
 ## Latest writing
 
-- [[Notes/Fixing Intel N100 hardware transcoding in Jellyfin\|Fixing Intel N100 hardware transcoding in Jellyfin]]
+- [[Notes/Technitium DHCP on Huawei HG8145X6\|Technitium DHCP on Huawei HG8145X6]]
 - [[Notes/Ghost of Tsushima crashing with DXGI error\|Ghost of Tsushima crashing with DXGI error]]
+- [[Notes/Fixing Intel N100 hardware transcoding in Jellyfin\|Fixing Intel N100 hardware transcoding in Jellyfin]]
 - [[Notes/Resetting the filter on a Xiaomi Mi Air Purifier 4\|Resetting the filter on a Xiaomi Mi Air Purifier 4]]
 - [[Notes/Split-horizon DNS breaks Let's Encrypt renewal in Cosmos Cloud\|Split-horizon DNS breaks Let's Encrypt renewal in Cosmos Cloud]]
-- [[Notes/There is no script engine for file extension .JS – Error\|There is no script engine for file extension .JS – Error]]
 
 { .block-language-dataview}
 
